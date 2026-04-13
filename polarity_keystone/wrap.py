@@ -190,22 +190,6 @@ _MODEL_PRICING: dict = {
     "qwen-plus":                    {"input": 0.40,  "output": 1.20},
     "qwen-turbo":                   {"input": 0.20,  "output": 0.60},
     "qwen3-235b-a22b":              {"input": 0.40,  "output": 1.20},
-
-    # ══════════════════════════════════════════════════════════════════
-    # Paragon tier aliases (mapped to upstream model pricing)
-    # ══════════════════════════════════════════════════════════════════
-    "polarity/paragon-fast":        {"input": 0.95,  "output": 3.15},   # → z-ai/glm-5.1
-    "polarity/paragon-mini":        {"input": 0.12,  "output": 0.99},   # → minimax/minimax-m2.5
-    "polarity/paragon-mid":         {"input": 3.00,  "output": 15.00},  # → claude-sonnet-4-6
-    "polarity/paragon-md":          {"input": 3.00,  "output": 15.00},  # → claude-sonnet-4-6
-    "polarity/paragon-context":     {"input": 0.75,  "output": 4.50},   # → openai/gpt-5.4-mini
-    "polarity/paragon-large":       {"input": 0.60,  "output": 2.50},   # → moonshotai/kimi-k2-thinking
-    "polarity/paragon-high":        {"input": 3.00,  "output": 15.00},  # → claude-sonnet-4-6
-    "polarity/paragon-oracle":      {"input": 1.75,  "output": 14.00},  # → gpt-5.3-codex
-    "polarity/paragon-max":         {"input": 15.00, "output": 75.00},  # → claude-opus-4-6
-    "polarity/paragon-research-preview":       {"input": 0.95, "output": 3.15},
-    "polarity/paragon-research-preview-heavy": {"input": 3.00, "output": 15.00},
-    "polarity/paragon-research-preview-low":   {"input": 1.00, "output": 5.00},
 }
 
 
